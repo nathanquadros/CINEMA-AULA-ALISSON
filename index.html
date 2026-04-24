@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineVault — Filmes Favoritos</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Bebas Neue (títulos) + DM Sans (corpo) -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       GRAIN OVERLAY — textura cinematográfica
+  ════════════════════════════════════════════════ -->
+  <div class="grain"></div>
+
+  <!-- ═══════════════════════════════════════════════
+       HEADER / NAVEGAÇÃO
+  ════════════════════════════════════════════════ -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="CineVault — Home">
+        <span class="logo-icon">▶</span>
+        <span class="logo-text">Cine<em>Vault</em></span>
+      </a>
+
+      <!-- Nav -->
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════════ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Curadoria pessoal</p>
+      <h1 id="hero-title" class="hero-title">Os filmes que<br /><em>definem</em> minha vida</h1>
+      <p class="hero-sub">Uma coleção cuidadosa de obras que marcaram minha jornada no cinema.</p>
+    </div>
+    <!-- Decoração: faixa de filme -->
+    <div class="film-strip" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       GRADE DE FILMES
+  ════════════════════════════════════════════════ -->
+  <main id="filmes" class="movies-section">
+    <div class="section-header">
+      <h2 class="section-title">Na Minha Prateleira</h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="movies-grid" id="moviesGrid">
+
+      <!-- ── Card 1 ── -->
+      <article class="movie-card" data-id="1">
+        <div class="card-poster">
+          <img
+            src="https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
+            alt="Pôster de O Poderoso Chefão"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <p class="card-overview">A saga épica de uma família da máfia italiana que dominou Hollywood e o imaginário coletivo por décadas.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-year">1972</span>
+            <span class="card-genre">Crime · Drama</span>
+          </div>
+          <h3 class="card-title">O Poderoso Chefão</h3>
+          <div class="card-footer">
+            <button class="btn-like" data-id="1" aria-label="Curtir O Poderoso Chefão">
+              <span class="like-icon">♥</span>
+              <span class="like-count">0</span>
+            </button>
+            <button class="btn-detail" data-id="1">Ver mais →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Card 2 ── -->
+      <article class="movie-card" data-id="2">
+        <div class="card-poster">
+          <img
+            src="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+            alt="Pôster de Clube da Luta"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <p class="card-overview">Um homem insone e um fabricante de sabão fundam um clube secreto que evolui para algo muito além do imaginado.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-year">1999</span>
+            <span class="card-genre">Thriller · Drama</span>
+          </div>
+          <h3 class="card-title">Clube da Luta</h3>
+          <div class="card-footer">
+            <button class="btn-like" data-id="2" aria-label="Curtir Clube da Luta">
+              <span class="like-icon">♥</span>
+              <span class="like-count">0</span>
+            </button>
+            <button class="btn-detail" data-id="2">Ver mais →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Card 3 ── -->
+      <article class="movie-card" data-id="3">
+        <div class="card-poster">
+          <img
+            src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIE.jpg"
+            alt="Pôster de Pulp Fiction"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <p class="card-overview">Histórias interligadas de crime, redenção e acaso no submundo de Los Angeles.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-year">1994</span>
+            <span class="card-genre">Crime · Thriller</span>
+          </div>
+          <h3 class="card-title">Pulp Fiction</h3>
+          <div class="card-footer">
+            <button class="btn-like" data-id="3" aria-label="Curtir Pulp Fiction">
+              <span class="like-icon">♥</span>
+              <span class="like-count">0</span>
+            </button>
+            <button class="btn-detail" data-id="3">Ver mais →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Card 4 ── -->
+      <article class="movie-card" data-id="4">
+        <div class="card-poster">
+          <img
+            src="https://image.tmdb.org/t/p/w500/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg"
+            alt="Pôster de Interstellar"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <p class="card-overview">Uma equipe de astronautas viaja além da galáxia para garantir a sobrevivência da humanidade. Tempo e amor desafiam a física.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-year">2014</span>
+            <span class="card-genre">Sci-Fi · Drama</span>
+          </div>
+          <h3 class="card-title">Interstellar</h3>
+          <div class="card-footer">
+            <button class="btn-like" data-id="4" aria-label="Curtir Interstellar">
+              <span class="like-icon">♥</span>
+              <span class="like-count">0</span>
+            </button>
+            <button class="btn-detail" data-id="4">Ver mais →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Card 5 ── -->
+      <article class="movie-card" data-id="5">
+        <div class="card-poster">
+          <img
+            src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+            alt="Pôster de O Cavaleiro das Trevas"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <p class="card-overview">Batman enfrenta o Coringa — uma força do caos puro — numa batalha que questiona os limites da ética e da justiça.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-year">2008</span>
+            <span class="card-genre">Ação · Crime</span>
+          </div>
+          <h3 class="card-title">O Cavaleiro das Trevas</h3>
+          <div class="card-footer">
+            <button class="btn-like" data-id="5" aria-label="Curtir O Cavaleiro das Trevas">
+              <span class="like-icon">♥</span>
+              <span class="like-count">0</span>
+            </button>
+            <button class="btn-detail" data-id="5">Ver mais →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Card 6 ── -->
+      <article class="movie-card" data-id="6">
+        <div class="card-poster">
+          <img
+            src="https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg"
+            alt="Pôster de Parasita"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <p class="card-overview">Uma família pobre infiltra-se na vida de uma família rica, desencadeando tensões de classe com consequências imprevisíveis.</p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-year">2019</span>
+            <span class="card-genre">Thriller · Drama</span>
+          </div>
+          <h3 class="card-title">Parasita</h3>
+          <div class="card-footer">
+            <button class="btn-like" data-id="6" aria-label="Curtir Parasita">
+              <span class="like-icon">♥</span>
+              <span class="like-count">0</span>
+            </button>
+            <button class="btn-detail" data-id="6">Ver mais →</button>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /movies-grid -->
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       MODAL "VER MAIS"
+  ════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">&times;</button>
+      <img class="modal-poster" id="modalPoster" src="" alt="" />
+      <div class="modal-info">
+        <p class="modal-meta" id="modalMeta"></p>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-overview" id="modalOverview"></p>
+        <a class="modal-search-link" id="modalSearchLink" target="_blank" rel="noopener noreferrer">
+          Buscar no Google →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       RODAPÉ
+  ════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="logo-text footer-logo">Cine<em>Vault</em></span>
+      <p class="footer-copy">Feito com ♥ e muito cinema · 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

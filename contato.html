@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — CineVault</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Textura cinematográfica -->
+  <div class="grain"></div>
+
+  <!-- ═══════════════════════════════════════════════
+       HEADER / NAVEGAÇÃO
+  ════════════════════════════════════════════════ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="CineVault — Home">
+        <span class="logo-icon">▶</span>
+        <span class="logo-text">Cine<em>Vault</em></span>
+      </a>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="contato.html" class="nav-link active">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════
+       SEÇÃO DE CONTATO
+  ════════════════════════════════════════════════ -->
+  <main class="contact-section">
+
+    <!-- Cabeçalho da seção -->
+    <div class="contact-header">
+      <p class="hero-eyebrow">Fale comigo</p>
+      <h1 class="hero-title">Vamos <em>conversar</em><br />sobre cinema</h1>
+      <p class="hero-sub">Sugestões de filmes, críticas ou só um papo sobre a sétima arte. Manda ver.</p>
+    </div>
+
+    <!-- Card do formulário -->
+    <div class="contact-card">
+
+      <!-- Ícone decorativo -->
+      <div class="contact-icon" aria-hidden="true">✉</div>
+
+      <form id="contactForm" class="contact-form" novalidate>
+
+        <!-- Nome -->
+        <div class="form-group">
+          <label for="nome" class="form-label">Nome</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            class="form-input"
+            placeholder="Seu nome completo"
+            autocomplete="name"
+            required
+          />
+          <span class="form-error" id="nomeError" role="alert"></span>
+        </div>
+
+        <!-- E-mail -->
+        <div class="form-group">
+          <label for="email" class="form-label">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form-input"
+            placeholder="seu@email.com"
+            autocomplete="email"
+            required
+          />
+          <span class="form-error" id="emailError" role="alert"></span>
+        </div>
+
+        <!-- Mensagem -->
+        <div class="form-group">
+          <label for="mensagem" class="form-label">Mensagem</label>
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            class="form-input form-textarea"
+            placeholder="Qual filme você recomenda? 🎬"
+            rows="5"
+            required
+          ></textarea>
+          <span class="form-error" id="mensagemError" role="alert"></span>
+        </div>
+
+        <!-- Botão enviar -->
+        <button type="submit" class="btn-submit" id="btnSubmit">
+          <span class="btn-text">Enviar Mensagem</span>
+          <span class="btn-icon">→</span>
+        </button>
+
+      </form>
+
+      <!-- Mensagem de sucesso (oculta inicialmente) -->
+      <div class="success-message" id="successMessage" hidden>
+        <div class="success-icon">✓</div>
+        <h3 class="success-title">Mensagem enviada!</h3>
+        <p class="success-text">Obrigado pelo contato. Responderei em breve — talvez com uma lista de filmes 🎬</p>
+        <button class="btn-back" id="btnBack">Enviar outra mensagem</button>
+      </div>
+
+    </div><!-- /contact-card -->
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       RODAPÉ
+  ════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="logo-text footer-logo">Cine<em>Vault</em></span>
+      <p class="footer-copy">Feito com ♥ e muito cinema · 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
